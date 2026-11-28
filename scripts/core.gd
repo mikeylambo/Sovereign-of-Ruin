@@ -294,7 +294,7 @@ func eject(p: Part, thrown: bool) -> void:
 	else:
 		v = Vector2(facing * randf_range(-1.0, 0.4) * 260.0 + (p.grip().x - position.x) * 3.0, -520)
 	Game.inst.spawn_debris_part(p, v, thrown)
-	if not thrown:
+	if not thrown and not dead:
 		part_lost.emit(p)
 	else:
 		Game.inst.on_shed(p)
