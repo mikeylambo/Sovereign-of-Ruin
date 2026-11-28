@@ -48,9 +48,10 @@ func arc_point(u: float) -> Vector2:
 
 
 func _draw() -> void:
-	var body := tint(Color(0.3, 0.1, 0.05))
+	var body := tint(Color(0.66, 0.24, 0.08))
 	var dark := tint(WARM_DARK)
 	var sw := sin(walk) * 6.0
+	Geo.draw_glow(self, Vector2(0, -44), 70, Color(1.0, 0.45, 0.15, 0.28))
 	draw_line(Vector2(-6, -34), Vector2(-8 + sw, 0), dark, 9.0)
 	draw_line(Vector2(6, -34), Vector2(8 - sw, 0), dark, 9.0)
 	draw_colored_polygon(PackedVector2Array([Vector2(-16, -66), Vector2(16, -66), Vector2(13, -32), Vector2(-13, -32)]), body)

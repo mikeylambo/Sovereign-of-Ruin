@@ -113,7 +113,7 @@ func _collide(c: Core) -> void:
 func _draw() -> void:
 	var sx := randf_range(-2, 2) * shake
 	draw_set_transform(Vector2(sx, 0), 0.0, Vector2.ONE)
-	var body := tint(Color(0.2, 0.06, 0.05))
+	var body := tint(Color(0.5, 0.14, 0.07))
 	var dark := tint(WARM_DARK)
 	var x0 := -L * 0.5
 	# wheels

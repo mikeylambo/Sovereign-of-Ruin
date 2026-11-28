@@ -88,6 +88,7 @@ func _draw() -> void:
 	var dark := tint(WARM_DARK)
 	var rim := tint(AMBER * 0.6)
 	var sw := sin(walk) * 6.0
+	Geo.draw_glow(self, Vector2(0, -40), 70, Color(1.0, 0.45, 0.15, 0.28))
 	# legs
 	draw_line(Vector2(-4, -32), Vector2(-6 + sw, 0), dark, 7.0)
 	draw_line(Vector2(5, -32), Vector2(6 - sw, 0), dark, 7.0)

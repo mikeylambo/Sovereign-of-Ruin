@@ -2,8 +2,8 @@ class_name Enemy
 extends Node2D
 ## Base police unit. Warm-coloured so it never reads as a part (Value rule).
 
-const WARM_BODY := Color(0.24, 0.08, 0.06)
-const WARM_DARK := Color(0.13, 0.04, 0.03)
+const WARM_BODY := Color(0.62, 0.22, 0.1)
+const WARM_DARK := Color(0.38, 0.12, 0.06)
 const AMBER := Color(1.7, 0.75, 0.18)
 const RED := Color(2.2, 0.25, 0.15)
 
