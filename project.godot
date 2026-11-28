@@ -1,0 +1,33 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Sovereign of Ruin"
+config/description="THE CITY IS YOUR BODY. Phase 0 thesis prototype."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.4", "Forward Plus")
+
+[autoload]
+
+Tuning="*res://scripts/tuning.gd"
+Sfx="*res://scripts/sfx.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+common/physics_ticks_per_second=60
+
+[rendering]
+
+viewport/hdr_2d=true
+anti_aliasing/quality/msaa_2d=2
+environment/defaults/default_clear_color=Color(0.02, 0.01, 0.05, 1)

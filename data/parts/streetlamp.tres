@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PartDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/part_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"streetlamp"
+display_name = "Streetlamp"
+visual_kind = &"lamp"
+prefers = 0
+max_hp = 30.0
+length = 220.0
+thickness = 18.0
+damage = 10.0
+knockback = 420.0
+strike_startup = 6
+strike_active = 4
+strike_recovery = 10
+impact_tier = 0
+world_upright = true

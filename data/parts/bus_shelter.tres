@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="PartDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/part_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"bus_shelter"
+display_name = "Bus Shelter"
+visual_kind = &"shelter"
+prefers = 1
+max_hp = 50.0
+length = 210.0
+thickness = 84.0
+damage = 16.0
+knockback = 520.0
+strike_startup = 10
+strike_active = 5
+strike_recovery = 14
+impact_tier = 1
+stomp_radius = 160.0
+stomp_damage = 30.0
+world_upright = true

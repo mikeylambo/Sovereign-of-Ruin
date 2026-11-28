@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PartDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/part_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"car"
+display_name = "Car"
+visual_kind = &"car"
+prefers = 0
+max_hp = 60.0
+length = 170.0
+thickness = 64.0
+damage = 25.0
+knockback = 950.0
+strike_startup = 12
+strike_active = 6
+strike_recovery = 18
+impact_tier = 1
+ground_pad = 2.0
